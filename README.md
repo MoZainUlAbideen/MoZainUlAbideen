@@ -105,7 +105,7 @@ A buried sensor node (ESP32-S3 and Raspberry Pi) that tells light vehicles, heav
 
 ## Experience
 
-**Computer Vision Engineer**, XABTA Digital, Islamabad . *Nov 2026 -*<br/>
+**Computer Vision Engineer**, XABTA Digital, Islamabad . *Nov 2026 - Present*<br/>
 - Built and maintained dataset curation, validation, and quality-assurance workflows for computer vision and document understanding tasks.
 - Worked on production-grade Document AI and intelligent document processing systems involving OCR, document layout analysis, computer vision, and Vision-Language Models.
 - Conducted model evaluation, benchmarking, fine-tuning, and experimentation to identify suitable models for production use.
